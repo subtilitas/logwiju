@@ -238,3 +238,7 @@ quietly. All three run in CI and block a release if they fail.
 ## Licence
 
 MIT — see [LICENSE](LICENSE).
+
+---
+
+In collaboration with Claude Code.
